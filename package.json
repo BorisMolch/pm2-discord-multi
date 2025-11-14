@@ -1,0 +1,54 @@
+{
+  "name": "pm2-discord-multi",
+  "version": "1.0.0",
+  "description": "A PM2 module to emit events to discord with per-process webhook support",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FranciscoG/pm2-discord"
+  },
+  "keywords": [
+    "pm2",
+    "discord",
+    "multi-process"
+  ],
+  "author": "Francisco <info@franciscog.com> (https://github.com/FranciscoG)",
+  "licenses": [
+    {
+      "type": "MIT",
+      "url": "https://github.com/FranciscoG/pm2-discord/blob/master/LICENSE"
+    }
+  ],
+  "bugs": {
+    "url": "https://github.com/FranciscoG/pm2-discord/issues"
+  },
+  "homepage": "https://github.com/FranciscoG/pm2-discord",
+  "dependencies": {
+    "pm2": "^4.1.2",
+    "pmx": "^1.6.7",
+    "request": "^2.88.0",
+    "strip-ansi": "^6.0.0"
+  },
+  "config": {
+    "discord_url": null,
+    "process_webhooks": null,
+    "process_name": null,
+    "log": false,
+    "error": true,
+    "kill": true,
+    "exception": true,
+    "restart": false,
+    "delete": false,
+    "stop": true,
+    "restart overlimit": true,
+    "exit": false,
+    "start": false,
+    "online": false,
+    "buffer": true,
+    "buffer_seconds": 1,
+    "queue_max": 100
+  }
+}
